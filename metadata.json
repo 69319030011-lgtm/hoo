@@ -1,0 +1,6 @@
+{
+  "name": "SmartStock — ระบบจัดการคลังสินค้า",
+  "description": "ระบบเช็กสต็อกสินค้าและติดตามการรับเข้า-เบิกออกแบบเรียลไทม์ด้วย Firebase Firestore และ Google Authentication",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

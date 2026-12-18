@@ -1,0 +1,183 @@
+{
+  "entities": {
+    "WorkspaceMeta": {
+      "title": "WorkspaceMeta",
+      "description": "Metadata and initial sample seeding flag for a user's SmartStock inventory workspace.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the workspace owner."
+        },
+        "seeded": {
+          "type": "boolean",
+          "description": "Whether initial sample products and movements have been initialized."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the workspace was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the workspace metadata was last updated."
+        }
+      },
+      "required": ["ownerId", "seeded", "createdAt", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "An inventory item tracked in SmartStock.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the product owner."
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Stock Keeping Unit identifier."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "description": "Display name of the product."
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "เครื่องเขียนและสำนักงาน",
+            "อุปกรณ์ไอที",
+            "บรรจุภัณฑ์",
+            "วัสดุสิ้นเปลือง"
+          ],
+          "description": "Product category."
+        },
+        "stock": {
+          "type": "integer",
+          "description": "Current quantity on hand (>= 0)."
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "description": "Unit of measure (e.g. ชิ้น, กล่อง, รีม)."
+        },
+        "minStock": {
+          "type": "integer",
+          "description": "Minimum threshold for low-stock alert (>= 0)."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Optional shelf location or supplier note."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the product was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the product was last updated."
+        }
+      },
+      "required": ["ownerId", "sku", "name", "category", "stock", "unit", "minStock", "note", "createdAt", "updatedAt"]
+    },
+    "StockMovement": {
+      "title": "StockMovement",
+      "description": "Immutable stock-in or stock-out ledger entry for a product.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "productId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Document ID of the associated Product."
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "SKU snapshot at the time of movement."
+        },
+        "productName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "description": "Product name snapshot at the time of movement."
+        },
+        "type": {
+          "type": "string",
+          "enum": ["IN", "OUT"],
+          "description": "Movement direction."
+        },
+        "qty": {
+          "type": "integer",
+          "description": "Positive quantity moved (>= 1)."
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "description": "Unit snapshot at the time of movement."
+        },
+        "balanceAfter": {
+          "type": "integer",
+          "description": "Resulting stock balance after this movement (>= 0)."
+        },
+        "date": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Transaction date in YYYY-MM-DD format."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Movement note or reason."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the movement was recorded."
+        }
+      },
+      "required": ["ownerId", "productId", "sku", "productName", "type", "qty", "unit", "balanceAfter", "date", "note", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/meta/{metaId}": {
+      "schema": { "$ref": "#/entities/WorkspaceMeta" },
+      "description": "Workspace initialization sentinel and metadata owned by userId."
+    },
+    "/users/{userId}/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Inventory products belonging to userId."
+    },
+    "/users/{userId}/movements/{movementId}": {
+      "schema": { "$ref": "#/entities/StockMovement" },
+      "description": "Immutable stock movement history belonging to userId."
+    }
+  }
+}

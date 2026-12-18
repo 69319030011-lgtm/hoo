@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แดชบอร์ดสรุปภาพรวม — SmartStock</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eea8cd2aad33f831===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#1D2C63',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCF',
+        'light-on-tertiary-container': '#5C1900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#832700',
+        'dark-on-tertiary-container': '#FFDBCF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script data-stitch-original-src="3c325d76406f09e1===../../firebase-config.js">/**
+ * StockPulse — Firebase Configuration
+ * นำค่า Config จาก Firebase Console > Project Settings > Your apps มาวางแทนที่ด้านล่าง
+ * รองรับการทำงานทั้งแบบ Demo Mode (เมื่อยังไม่ได้ใส่ API Key) และ Firestore Real-time Mode
+ */
+globalThis.STOCKPULSE_FIREBASE_CONFIG = {
+  apiKey: "YOUR_FIREBASE_API_KEY",
+  authDomain: "your-project-id.firebaseapp.com",
+  projectId: "your-project-id",
+  storageBucket: "your-project-id.appspot.com",
+  messagingSenderId: "123456789012",
+  appId: "1:123456789012:web:abcdef123456"
+};
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Mobile Backdrop -->
+    <div id="sidebar-backdrop" onclick="toggleMobileMenu(false)" class="fixed inset-0 bg-light-inverse-surface/40 z-30 lg:hidden hidden"></div>
+
+    <!-- Shared Sidebar -->
+    <aside id="app-sidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-64 bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between min-h-screen transform -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter ease-surface-enter shrink-0">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <!-- Brand -->
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <i data-lucide="boxes" class="w-5 h-5"></i>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">SmartStock</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ระบบจัดการคลังสินค้า</span>
+            </div>
+          </a>
+          <button type="button" onclick="toggleMobileMenu(false)" aria-label="ปิดเมนู" class="lg:hidden p-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="เมนูหลัก" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container">
+            <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">แดชบอร์ด</span>
+          </a>
+          <a href="../inventory/Inventory.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <i data-lucide="package" class="w-4 h-4 shrink-0"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">รายการสินค้า</span>
+          </a>
+          <a href="../movements/StockMovements.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <i data-lucide="arrow-left-right" class="w-4 h-4 shrink-0"></i>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">บันทึกเข้า-ออก</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="p-gutter-lg border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">สินค้าใกล้หมด</span>
+          <span id="sidebar-low-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-error text-light-on-error font-label text-label-sm tabular-nums">4</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+          <i data-lucide="database" class="w-3.5 h-3.5 shrink-0 text-light-primary"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Firestore Sync: พร้อมใช้งาน</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Shared Top Header -->
+      <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md sm:px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="toggleMobileMenu(true)" aria-label="เปิดเมนู" class="lg:hidden p-gutter-sm rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+          <div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">แดชบอร์ดสรุปภาพรวม</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant hidden sm:block">ภาพรวมสต็อกสินค้าและรายการเคลื่อนไหวล่าสุด</p>
+          </div>
+        </div>
+
+        <!-- User Profile & Logout (Top-Right) -->
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm shrink-0">ณจ</div>
+            <div class="hidden sm:flex flex-col text-left">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ณัฐวุฒิ ใจดี</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">nattawut@stockpulse.co.th</span>
+            </div>
+          </div>
+          <a href="../login/Login.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-error-container hover:text-light-on-error-container hover:border-light-error transition-colors duration-state-change">
+            <i data-lucide="log-out" class="w-4 h-4"></i>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm hidden sm:inline">ออกจากระบบ</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <main class="flex-1 p-gutter-md sm:p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- 4 Summary Metric Cards -->
+        <section aria-label="สรุปตัวเลขสำคัญ" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- Card 1: Total Products -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">รายการสินค้าทั้งหมด</h2>
+              <span class="w-9 h-9 rounded bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <i data-lucide="package" class="w-4 h-4"></i>
+              </span>
+            </header>
+            <div>
+              <p id="stat-total-items" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">128</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">รายการที่เปิดใช้งาน</p>
+            </div>
+          </article>
+
+          <!-- Card 2: Total Units in Stock -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">จำนวนชิ้นรวมในคลัง</h2>
+              <span class="w-9 h-9 rounded bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+              </span>
+            </header>
+            <div>
+              <p id="stat-total-units" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">4,820</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">หน่วยนับรวมทุกหมวดหมู่</p>
+            </div>
+          </article>
+
+          <!-- Card 3: Low Stock Alerts (Red Highlight) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-error-container border border-light-error rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-error-container">สินค้าใกล้หมด (Low Stock)</h2>
+              <span class="w-9 h-9 rounded bg-light-error text-light-on-error inline-flex items-center justify-center shrink-0">
+                <i data-lucide="alert-triangle" class="w-4 h-4"></i>
+              </span>
+            </header>
+            <div>
+              <p id="stat-low-stock" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-error-container tabular-nums">4</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-error-container">รายการที่ต้องสั่งซื้อเพิ่ม</p>
+            </div>
+          </article>
+
+          <!-- Card 4: Today's Movements -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm h-full">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">รายการเข้า-ออกวันนี้</h2>
+              <span class="w-9 h-9 rounded bg-success-container text-on-success-container inline-flex items-center justify-center shrink-0">
+                <i data-lucide="arrow-left-right" class="w-4 h-4"></i>
+              </span>
+            </header>
+            <div>
+              <p id="stat-today-movements" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">18</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">รับเข้า 11 • เบิกออก 7</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Main Grid: 7-Day Chart + Low Stock Alerts -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- 7-Day Stock In vs Stock Out Bar Chart (7 cols) -->
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ความเคลื่อนไหวสินค้าย้อนหลัง 7 วัน</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เปรียบเทียบจำนวนสินค้าเข้า (Stock In) และเบิกออก (Stock Out)</p>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="inline-flex items-center gap-gutter-xs">
+                  <span class="w-3 h-3 rounded-sm bg-light-primary inline-block"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">รับเข้า (In)</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs">
+                  <span class="w-3 h-3 rounded-sm bg-warning inline-block"></span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">เบิกออก (Out)</span>
+                </span>
+              </div>
+            </header>
+
+            <!-- Interactive Bar Chart -->
+            <div id="chart-container" class="w-full pt-gutter-md">
+              <div class="grid grid-cols-7 gap-gutter-sm sm:gap-gutter-md items-end h-60 border-b border-light-outline-variant pb-gutter-sm" id="bar-chart-grid">
+                <!-- Rendered by JS -->
+              </div>
+              <div class="grid grid-cols-7 gap-gutter-sm sm:gap-gutter-md pt-gutter-xs text-center" id="bar-chart-labels">
+                <!-- Rendered by JS -->
+              </div>
+            </div>
+          </article>
+
+          <!-- Low Stock Alerts Panel (5 cols) -->
+          <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-error rounded-md overflow-hidden flex flex-col">
+            <header class="bg-light-error-container px-gutter-lg py-gutter-md border-b border-light-error flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <i data-lucide="alert-octagon" class="w-5 h-5 text-light-on-error-container shrink-0"></i>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-error-container">แจ้งเตือนสินค้าใกล้หมด</h2>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-error-container">จำนวนคงเหลือ &lt;= จุดสั่งซื้อขั้นต่ำ (Min Stock)</p>
+                </div>
+              </div>
+            </header>
+
+            <ul id="low-stock-list" class="divide-y divide-light-outline-variant">
+              <!-- Populated by JS -->
+            </ul>
+
+            <footer class="p-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">อัปเดตอัตโนมัติจากคลังสินค้า</span>
+              <a href="../movements/StockMovements.html" class="inline-flex items-center gap-gutter-xs text-light-primary hover:underline font-label text-label-sm">
+                <span data-design-text-token="label-sm">บันทึกรับเข้าทันที</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </footer>
+          </article>
+
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_PRODUCTS = [
+      { id: 'p1', sku: 'SKU-1001', name: 'กระดาษ A4 Double A 80 แกรม', category: 'เครื่องเขียนและสำนักงาน', stock: 45, unit: 'รีม', minStock: 15, note: 'ชั้นวาง A-02' },
+      { id: 'p2', sku: 'SKU-1002', name: 'หมึกพิมพ์ HP 682 สีดำ', category: 'อุปกรณ์ไอที', stock: 3, unit: 'กล่อง', minStock: 8, note: 'ใกล้หมด สั่งเติมด่วน' },
+      { id: 'p3', sku: 'SKU-1003', name: 'เทปใสปิดกล่อง 2 นิ้ว 45 หลา', category: 'บรรจุภัณฑ์', stock: 0, unit: 'ม้วน', minStock: 20, note: 'หมดสต็อกชั่วคราว' },
+      { id: 'p4', sku: 'SKU-1004', name: 'กล่องพัสดุไปรษณีย์ เบอร์ C', category: 'บรรจุภัณฑ์', stock: 12, unit: 'แพ็ก', minStock: 15, note: 'โซน B-01' },
+      { id: 'p5', sku: 'SKU-1005', name: 'เมาส์ไร้สาย Logitech M185', category: 'อุปกรณ์ไอที', stock: 19, unit: 'ชิ้น', minStock: 5, note: 'ตู้เก็บอุปกรณ์ IT' },
+      { id: 'p6', sku: 'SKU-1006', name: 'เจลแอลกอฮอล์ล้างมือ 500 มล.', category: 'วัสดุสิ้นเปลือง', stock: 4, unit: 'ขวด', minStock: 10, note: 'วางหน้าออฟฟิศ' },
+      { id: 'p7', sku: 'SKU-1007', name: 'แฟ้มสันกว้าง A4 ตราช้าง', category: 'เครื่องเขียนและสำนักงาน', stock: 38, unit: 'เล่ม', minStock: 10, note: 'ชั้นวาง A-04' }
+    ];
+
+    const CHART_DATA = [
+      { day: '12 ธ.ค.', inQty: 42, outQty: 28 },
+      { day: '13 ธ.ค.', inQty: 35, outQty: 31 },
+      { day: '14 ธ.ค.', inQty: 18, outQty: 24 },
+      { day: '15 ธ.ค.', inQty: 64, outQty: 39 },
+      { day: '16 ธ.ค.', inQty: 50, outQty: 44 },
+      { day: '17 ธ.ค.', inQty: 28, outQty: 33 },
+      { day: '18 ธ.ค.', inQty: 56, outQty: 29 }
+    ];
+
+    function getProducts() {
+      try {
+        const saved = localStorage.getItem('stockpulse_products');
+        if (saved) return JSON.parse(saved);
+      } catch (e) {}
+      return DEFAULT_PRODUCTS;
+    }
+
+    function toggleMobileMenu(open) {
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (open) {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    function renderDashboard() {
+      const products = getProducts();
+      const totalItems = products.length;
+      const totalUnits = products.reduce((acc, p) => acc + Number(p.stock || 0), 0);
+      const lowItems = products.filter(p => Number(p.stock) <= Number(p.minStock));
+
+      document.getElementById('stat-total-items').textContent = totalItems.toLocaleString('en-US');
+      document.getElementById('stat-total-units').textContent = totalUnits.toLocaleString('en-US');
+      document.getElementById('stat-low-stock').textContent = lowItems.length.toLocaleString('en-US');
+      document.getElementById('sidebar-low-count').textContent = lowItems.length.toLocaleString('en-US');
+
+      // Render Low Stock List
+      const listEl = document.getElementById('low-stock-list');
+      if (lowItems.length === 0) {
+        listEl.innerHTML = '<li class="p-gutter-lg text-center text-body-sm text-light-on-surface-variant">ไม่มีสินค้าใกล้หมดในขณะนี้</li>';
+      } else {
+        listEl.innerHTML = lowItems.map(item => {
+          const isOut = Number(item.stock) === 0;
+          const badgeText = isOut ? 'หมดสต็อก' : 'ใกล้หมด';
+          return `
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">${item.sku}</span>
+                  <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">${badgeText}</span>
+                </div>
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">${item.name}</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">คงเหลือ <strong class="text-light-error">${item.stock}</strong> / ขั้นต่ำ ${item.minStock} ${item.unit}</p>
+              </div>
+              <a href="../movements/StockMovements.html" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-sm transition-colors duration-state-change">
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>รับเข้า</span>
+              </a>
+            </li>
+          `;
+        }).join('');
+      }
+
+      // Render 7-Day Chart
+      const maxVal = Math.max(...CHART_DATA.flatMap(d => [d.inQty, d.outQty]), 10);
+      const chartGrid = document.getElementById('bar-chart-grid');
+      const chartLabels = document.getElementById('bar-chart-labels');
+
+      chartGrid.innerHTML = CHART_DATA.map(d => {
+        const inPct = Math.round((d.inQty / maxVal) * 100);
+        const outPct = Math.round((d.outQty / maxVal) * 100);
+        return `
+          <div class="flex items-end justify-center gap-1 h-full group relative">
+            <div class="w-3 sm:w-5 bg-light-primary rounded-t transition-opacity duration-state-change group-hover:opacity-90" style="height: ${inPct}%;" title="รับเข้า ${d.inQty} ชิ้น"></div>
+            <div class="w-3 sm:w-5 bg-warning rounded-t transition-opacity duration-state-change group-hover:opacity-90" style="height: ${outPct}%;" title="เบิกออก ${d.outQty} ชิ้น"></div>
+          </div>
+        `;
+      }).join('');
+
+      chartLabels.innerHTML = CHART_DATA.map(d => `
+        <div class="flex flex-col items-center">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">${d.day}</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums hidden sm:inline">${d.inQty}/${d.outQty}</span>
+        </div>
+      `).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.addEventListener('DOMContentLoaded', renderDashboard);
+  </script>
+
+
+</body></html>
